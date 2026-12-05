@@ -61,3 +61,4 @@ https://mp.weixin.qq.com/s/kmmF-sXSAfBIb_mLX5Xw1A
 
 - [远程工作的公司列表](https://github.com/remoteintech/remote-jobs) 
 - [相关的索引](https://github.com/lukasz-madon/awesome-remote-job)
+- [全球远程岗位每日追踪（含薪资与直投链接）](https://github.com/Tivrin/global-remote-jobs-2026)
